@@ -1,0 +1,26 @@
+{
+  "name": "njeri-ink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A live Nairobi tee shop and a four-film vertical video workshop.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "watch": "node tools/watch.cjs",
+    "proof": "node src/film.cjs 4 proof",
+    "render": "node src/film.cjs",
+    "check": "node tools/check.cjs",
+    "capture": "node tools/capture.cjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "6.0.3",
+    "@fontsource/dm-sans": "6.0.2",
+    "@napi-rs/canvas": "0.1.80",
+    "jsqr": "1.4.0",
+    "playwright-core": "1.66.1",
+    "qrcode": "1.5.4"
+  }
+}

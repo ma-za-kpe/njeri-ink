@@ -1,0 +1,6 @@
+* text=auto
+*.flac binary
+*.png binary
+*.mp4 binary
+*.jpg binary
+*.woff2 binary

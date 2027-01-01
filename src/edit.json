@@ -1,0 +1,34 @@
+{
+  "title": "Bestie Deposit",
+  "shop": "https://njeri-ink-nairobi.crewapps.site/",
+  "brandUrl": "tellcrew.app",
+  "question": "YOUR FIRST CLIENT?",
+  "answer": "Check the group chat.",
+  "prompt": "Crew, turn my flyer into a website.",
+  "cuts": [
+    [0, 135, "cast", 0],
+    [135, 285, "colour"],
+    [285, 405, "cast", 135],
+    [405, 540, "how"],
+    [540, 735, "cast", 255],
+    [735, 900, "end"]
+  ],
+  "captions": [
+    [0, 36, "Madam CEO!"],
+    [36, 73, "Where’s your office?"],
+    [80, 101, "Hapa!"],
+    [105, 135, "Pick a colour."],
+    [135, 179, "Cream?"],
+    [179, 230, "Pink?"],
+    [230, 285, "Or Mint?"],
+    [293, 334, "You built that on your phone?"],
+    [340, 393, "I gave Crew my flyer."],
+    [405, 450, "Send the flyer."],
+    [450, 495, "Check the cost and approve."],
+    [495, 540, "Preview and go live."],
+    [553, 588, "Do my salon!"],
+    [609, 645, "Bestie discount?"],
+    [647, 686, "Bestie deposit!"],
+    [687, 735, "[Friends laugh]"]
+  ]
+}

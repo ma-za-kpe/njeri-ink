@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bestie Deposit — Njeri Ink, a Crew short</title>
+    <meta
+      name="description"
+      content="One Nairobi rooftop. One flyer. A working shop. Watch four shorts and rebuild the edit from open-source code."
+    />
+    <meta property="og:title" content="Bestie Deposit • A Nairobi short by Crew" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://ma-za-kpe.github.io/njeri-ink/images/social.jpg" />
+    <meta
+      property="og:description"
+      content="She showed her best friend a T-shirt. She got a pitch for a second shop. See the actual site and remix all four films."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="watch.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="https://tellcrew.app/" aria-label="Visit Crew"><img src="images/crew.png" alt="Crew" /></a>
+      <nav>
+        <a href="#lessons">All films</a><a href="#make">Tutorial</a
+        ><a class="repo" href="https://github.com/ma-za-kpe/njeri-ink">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="feature" id="watch">
+        <div class="details">
+          <div class="eyebrow">
+            <i></i> NAIROBI, KENYA &nbsp; / &nbsp; <span id="number">04</span> &nbsp; / &nbsp; 30 SEC
+          </div>
+          <h1 id="title">Bestie<br /><em>Deposit.</em></h1>
+          <p id="summary">
+            “Madam CEO! Where’s your office?” Njeri holds up her phone. By the end of tea, her best friend
+            wants a website too.
+          </p>
+          <div class="actions">
+            <button id="play">▶ &nbsp; Play film</button
+            ><a href="https://njeri-ink-nairobi.crewapps.site/">Try her shop ↗</a>
+          </div>
+          <div class="meta">Fictional story · AI cast and music · Real Crew screens</div>
+        </div>
+        <div class="stage">
+          <div class="movie">
+            <video
+              id="film"
+              src="4.mp4"
+              poster="images/4.jpg"
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Bestie Deposit"
+            >
+              <track kind="captions" label="English" srclang="en" src="4.vtt" />
+            </video>
+            <button id="cover" aria-label="Play selected film">▶</button>
+          </div>
+        </div>
+        <aside>
+          <b>JUMP TO A SCENE</b>
+          <div id="scenes"></div>
+          <a id="download" href="4.mp4" download>Save MP4 ↓</a>
+        </aside>
+      </section>
+      <section id="lessons">
+        <h2>One flyer. Four shorts.</h2>
+        <div id="films"></div>
+      </section>
+      <section id="shop">
+        <div>
+          <img id="tee" src="images/Cream.jpg" alt="Cream CEO tee from the live shop" />
+          <div id="swatches" aria-label="View a tee colour">
+            <button aria-pressed="true">Cream</button><button aria-pressed="false">Pink</button
+            ><button aria-pressed="false">Mint</button>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow">TRY THE DEMO</div>
+          <h2>Pick your CEO.</h2>
+          <p>
+            Each tap shows a screen captured from Njeri’s published site. Try the real picker on the shop,
+            then borrow this idea for your own flyer.
+          </p>
+          <blockquote>
+            Let shoppers tap Cream, Pink or Mint. Change only the fabric colour. Keep my print the same.
+          </blockquote>
+          <div class="actions">
+            <button id="copy">Copy prompt</button
+            ><a href="https://njeri-ink-nairobi.crewapps.site/">Open shop ↗</a>
+          </div>
+          <p class="meta">Demo only. The example inbox cannot receive orders.</p>
+        </div>
+      </section>
+      <section id="make">
+        <div class="eyebrow">BEHIND THE FILMS</div>
+        <h2>Make one of your own.</h2>
+        <ol>
+          <li>
+            <b>Build a real example.</b> Start with a flyer you can share. Confirm the price, sizes and
+            contact. Review the quote before approving. Test the shop from a fresh browser after
+            publishing.
+          </li>
+          <li>
+            <b>Cut around a question.</b> Find the moment your viewer wants proof. Pause the conversation
+            and let the real product answer it. Return to the same conversation for the punchline.
+          </li>
+          <li>
+            <b>Render the cut.</b> The example includes the recorded performances and shop captures.
+            Install Node and FFmpeg, then use the commands below. You can edit the final card without
+            generating another scene.
+          </li>
+        </ol>
+        <pre><code>git clone https://github.com/ma-za-kpe/njeri-ink.git
+cd njeri-ink
+npm ci
+npm test
+npm run render -- 4
+npm run check -- 4</code></pre>
+        <div class="actions">
+          <a class="primary" href="https://github.com/ma-za-kpe/njeri-ink/blob/main/TUTORIAL.md"
+            >Step-by-step tutorial ↗</a
+          ><a href="https://github.com/ma-za-kpe/njeri-ink/blob/main/SCRIPT.md">Read the script</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://tellcrew.app/">Crew</a> &nbsp; / &nbsp; Made with Maku Pauline mAzakpe in the
+      director’s chair. &nbsp;
+      <a href="https://github.com/ma-za-kpe/njeri-ink/blob/main/MEDIA.md">Media credits</a>
+    </footer>
+  </body>
+</html>
